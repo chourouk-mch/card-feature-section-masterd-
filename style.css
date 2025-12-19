@@ -1,0 +1,322 @@
+ section{
+   font-family: "Poppins", sans-serif;
+   
+}
+section .head{
+ display:flex;
+ flex-direction:column;
+ text-align:center;
+ margin:0 auto;
+  
+}
+section .head .titre{
+ font-weight:400;
+ color:#676767;
+ margin-bottom:0;
+
+}
+
+section .head .titl{
+ margin-top:0;
+ margin-bottom:0;
+ line-height:1.3;
+ font-size:1.6em;
+}
+section .head .desc{
+ max-width:400px;
+ margin:15px auto;
+ font-size:0.8em;
+ line-height:1.3;
+}
+
+@keyframes fadefromtop{
+	from{
+		opacity:0;
+		transform: translateY(-40px);
+		
+	}
+	
+	to{
+		opacity: 1;
+		transform: translateY(0);
+	}
+}
+
+section .team{
+  display:flex;
+  justify-content:space-between;
+  align-items:flex-end;
+  width:255px;
+  height:130px;
+  box-shadow: 1px 0.2px 4px 1px gray;
+  border-radius:5px;
+  border-top:4.5px solid red;
+  padding:20px;
+  margin:50px 35%;
+  opacity:0;
+  animation:fadefromtop 1.5s ease forwards;
+}
+
+
+
+section .team .card h2{
+font-size:1.4em;
+font-weight:700;
+}
+section .team .card p{
+ line-height:1.5;
+ color:#676767;
+  font-size:0.9em;
+}
+
+section .karma{
+  display:flex;
+  justify-content:space-between;
+  align-items:flex-end;
+  width:255px;
+  height:130px;
+  box-shadow: 1px 0.2px 4px 1px gray;
+  border-radius:5px;
+  border-top:4px solid #FCAE4A ;
+  padding:20px;
+  margin:50px 35%;
+  animation:fadefrombottom 1.5s ease forwards;
+}
+
+@keyframes fadefrombottom{
+	from{
+		opacity:0;
+		transform:translateY(40px);
+	}
+	to{
+		opacity:1;
+		transform: translateY(0);
+	}
+}
+
+section .karma .card h2{
+  font-size:1.4em;
+  font-weight:700;
+}
+section .karma .card p{
+  color:#676767;
+  line-height:1.5;
+  font-size:0.9em;
+}
+
+section .supcal{
+  display:flex;
+  justify-content:space-between;
+  flex-direction:row;
+  margin:-35% 0;
+}
+
+section .supcal .supervisor{
+  display:flex;
+  justify-content:space-between;
+  align-items:flex-end;
+  width:255px;
+  height:130px;
+  box-shadow: 1px 0.2px 4px 1px gray;
+  border-radius:5px;
+  border-top:4px solid #008b82;
+  padding:20px;
+   animation:fadefromleft 1.5s ease forwards;
+}
+
+
+
+@keyframes fadefromleft{
+	from{
+		opacity:0;
+		transfrom: translateX(-40px);
+		
+	}
+	to{
+		opacity:1;
+		transform: translateX(0);
+		
+	}
+}
+
+section .supcal .supervisor .card h2{
+  font-size:1.4em;
+  font-weight:700;
+}
+section .supcal .supervisor .card p{
+  color:#676767;
+  line-height:1.5;
+  font-size:0.9em;
+}
+
+section .supcal .Calculator{
+  display:flex;
+  justify-content:space-between;
+  align-items:flex-end;
+  width:255px;
+  height:130px;
+  box-shadow: 1px 0.2px 4px 1px gray;
+  border-radius:5px;
+  border-top:4px solid #00618b;
+  padding:20px;
+  animation:fadefromright 1.5s ease forwards;
+}
+
+
+@keyframes fadefromright{
+	from{
+		opacity:0;
+		tranform:translateX(40px);
+	}
+	to{
+		opacity:1;
+		transform:translateX(0);
+	}
+}
+
+section .supcal .Calculator .card h2{
+  font-size:1.4em;
+  font-weight:700;
+}
+section .supcal .Calculator .card p{
+  color:#676767;
+  line-height:1.5;
+  font-size:0.9em;
+}
+
+
+@media (max-width:375px){
+  section {
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+  }
+  section .head{
+    font-size:1.1em;
+    }
+  section .head .desc{
+    font-size:0.6em;
+  }
+  
+  section .karma{
+    margin:auto;
+	align-items:center;
+	padding:10px;
+	margin-top:10px;
+  }
+    section .karma .card h2{
+    font-size:1em;
+  }
+  section .karma .card p{
+    font-size:0.7em;
+  }
+  section .team{
+    margin:auto;
+	align-items:center;
+	padding:10px;
+	margin-top:10px;
+  }
+    section .team .card h2{
+    font-size:1em;
+  }
+  section .team .card p{
+    font-size:0.7em;
+  }
+section .supcal{
+  display:flex;
+  justify-content:none;
+  flex-direction:column;
+  margin:auto;
+
+  }
+  section .supcal .Calculator{
+   margin-top:10px;
+    padding:10px;
+  }
+  section .supcal .Calculator .card h2{
+    font-size:1em;
+  }
+  section .supcal .Calculator .card p{
+    font-size:0.7em;
+  }
+  section .supcal .supervisor{
+    margin-top:10px;
+    padding:10px;
+  }
+    section .supcal .supervisor .card h2{
+    font-size:1em;
+  }
+  section .supcal .supervisor .card p{
+    font-size:0.7em;
+  }
+}
+
+
+
+@media (min-width:1440px){
+
+  section .head{
+    font-size:1.6em;
+    }
+  section .head .desc{
+    max-width:600px;
+  }
+  
+  section .karma{
+    margin:auto;
+   padding:10px;
+	align-items:space-between;
+	margin-top:25px;
+    width:350px;
+   height:170px;
+  }
+    section .karma .card h2{
+    font-size:1.4em;
+  }
+  section .karma .card p{
+    font-size:1em;
+  }
+  section .team{
+    margin:auto;
+    height:170px;
+    width:350px;
+	padding:10px;
+	margin-top:70px;
+   
+  }
+    section .team .card h2{
+    font-size:1.4em;
+  }
+  section .team .card p{
+    font-size:1em;
+  }
+
+  
+  section .supcal .Calculator{
+  height:170px;
+    padding:10px;
+    width:350px;
+    margin:15% 10%;
+	
+  }
+  section .supcal .Calculator .card h2{
+    font-size:1.4em;
+  }
+  section .supcal .Calculator .card p{
+    font-size:1em;
+  }
+  section .supcal .supervisor{
+    height:170px;
+    padding:10px;
+    width:350px;
+    margin:15% 10%;
+	
+  }
+    section .supcal .supervisor .card h2{
+    font-size:1.4em;
+  }
+  section .supcal .supervisor .card p{
+    font-size:1em;
+  }
+
+}
